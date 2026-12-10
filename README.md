@@ -11,7 +11,8 @@ A simple Android application that manages student records in a local SQLite data
 - Short confirmation messages after adding, updating and deleting
 
 ## Screenshot
-<img width="702" height="1600" alt="WhatsApp Image 2026-12-10 at 8 44 02 PM" src="https://github.com/user-attachments/assets/01c6fa98-5050-4ce2-bc44-d788ad21d266" />
+<img width="702" height="1600" alt="WhatsApp Image 2026-12-10 at 9 55 10 PM" src="https://github.com/user-attachments/assets/8a0d6932-b7a2-4bc6-8ab0-d5a0b796c89c" />
+
 
 ## Tech Stack
 
