@@ -2,8 +2,6 @@
 
 A simple Android application that manages student records in a local SQLite database, with complete **CRUD** (Create, Read, Update, Delete) operations.
 
-Developed for **CS-413: Mobile Application and Development**, Assignment 2.
-
 ## Features
 
 - **Add Data:** save a student’s Name, Surname and Marks
