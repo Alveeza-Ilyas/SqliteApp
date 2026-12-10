@@ -68,5 +68,5 @@ app/src/main/
 
 | Main Screen | Records Dialog |
 |---|---|
-| ![Main screen](<img width="702" height="1600" alt="WhatsApp Image 2026-12-10 at 8 44 02 PM" src="https://github.com/user-attachments/assets/01c6fa98-5050-4ce2-bc44-d788ad21d266" />
+| <img width="702" height="1600" alt="WhatsApp Image 2026-12-10 at 8 44 02 PM" src="https://github.com/user-attachments/assets/01c6fa98-5050-4ce2-bc44-d788ad21d266" />
 ) | ![Records dialog](screenshots/records.png) |
