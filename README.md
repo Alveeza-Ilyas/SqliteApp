@@ -12,6 +12,9 @@ Developed for **CS-413: Mobile Application and Development**, Assignment 2.
 - **Delete:** remove a record using its ID
 - Short confirmation messages after adding, updating and deleting
 
+## Screenshot
+<img width="702" height="1600" alt="WhatsApp Image 2026-12-10 at 8 44 02 PM" src="https://github.com/user-attachments/assets/01c6fa98-5050-4ce2-bc44-d788ad21d266" />
+
 ## Tech Stack
 
 | Component | Details |
@@ -64,8 +67,4 @@ app/src/main/
 | Update | Enter the ID and all new values, then tap **UPDATE** |
 | Delete | Enter the ID, then tap **DELETE** |
 
-## Screenshots
 
-| Main Screen
-|---|---|
-| <img width="702" height="1600" alt="WhatsApp Image 2026-12-10 at 8 44 02 PM" src="https://github.com/user-attachments/assets/01c6fa98-5050-4ce2-bc44-d788ad21d266" />
